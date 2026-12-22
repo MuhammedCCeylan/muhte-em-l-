@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "dev": "vite --open /src-template.html",
+    "build": "tsc && vite build && node scripts/bundle-single.mjs",
     "preview": "vite preview",
     "test": "npx tsx src/engine/ternary.test.ts"
   },
